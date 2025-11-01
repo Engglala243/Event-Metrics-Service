@@ -2,19 +2,19 @@
 
 A modern, responsive Next.js dashboard for uploading, processing, and analyzing user event data with comprehensive metrics visualization and admin capabilities.
 
-## 🚀 Project Overview
+## Project Overview
 
 The Event Metrics UI is a full-featured web application that provides an intuitive interface for managing CSV event data uploads, batch processing, and real-time metrics visualization. Built with Next.js 16 and TypeScript, it offers a seamless user experience for data analysts and administrators.
 
 ### Key Features
 
-- **📁 CSV Upload System** - Drag & drop interface with validation and progress tracking
-- **📊 Batch Management** - Real-time status monitoring and processing controls
-- **📈 Interactive Metrics** - Dynamic charts and exportable data tables
-- **🛡️ Admin Dashboard** - System monitoring and error management
-- **🎨 Modern UI** - Responsive design with Tailwind CSS and Lucide icons
+- **CSV Upload System** - Drag & drop interface with validation and progress tracking
+- **Batch Management** - Real-time status monitoring and processing controls
+- **Interactive Metrics** - Dynamic charts and exportable data tables
+- **Admin Dashboard** - System monitoring and error management
+- **Modern UI** - Responsive design with Tailwind CSS and Lucide icons
 
-## 🏗️ Architecture & Tech Stack
+## Architecture & Tech Stack
 
 ### Frontend Framework
 
@@ -42,13 +42,13 @@ The Event Metrics UI is a full-featured web application that provides an intuiti
 - **Playwright** - End-to-end testing
 - **ESLint** - Code linting
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Node.js** >= 18.0.0
 - **npm** or **yarn**
 - **Backend API** running on http://localhost:3000
 
-## ⚡ Quick Start
+## Quick Start
 
 ### 1. Installation
 
@@ -93,16 +93,16 @@ npm run build
 npm start
 ```
 
-## 🎯 Application Structure
+## Application Structure
 
 ```
 event-metrics-ui/
-├── app/                     # Next.js App Router
-│   ├── page.tsx            # 🏠 Dashboard (/)
-│   ├── upload/page.tsx     # 📁 CSV Upload (/upload)
-│   ├── batches/page.tsx    # 📦 Batch Management (/batches)
-│   ├── metrics/page.tsx    # 📊 Metrics Visualization (/metrics)
-│   ├── admin/page.tsx      # 🛡️ Admin Dashboard (/admin)
+├── app/                    # Next.js App Router
+│   ├── page.tsx            # Dashboard (/)
+│   ├── upload/page.tsx     # CSV Upload (/upload)
+│   ├── batches/page.tsx    # Batch Management (/batches)
+│   ├── metrics/page.tsx    # Metrics Visualization (/metrics)
+│   ├── admin/page.tsx      # Admin Dashboard (/admin)
 │   ├── layout.tsx          # Root layout with navigation
 │   └── globals.css         # Global styles
 ├── components/             # Reusable React components
@@ -134,9 +134,9 @@ event-metrics-ui/
 └── e2e/                    # End-to-end tests
 ```
 
-## 🖥️ Page-by-Page Guide
+## Page-by-Page Guide
 
-### 🏠 Dashboard (/)
+### Dashboard (/)
 
 **Main landing page with system overview**
 
@@ -145,7 +145,7 @@ event-metrics-ui/
 - **Getting Started** - Step-by-step user guide
 - **System Status** - Service availability indicator
 
-### 📁 Upload Page (/upload)
+### Upload Page (/upload)
 
 **CSV file upload interface**
 
@@ -164,7 +164,7 @@ user002,view,2025-01-15T10:35:00Z,
 user001,purchase,2025-01-15T10:45:00Z,"{\"amount\":99.99}"
 ```
 
-### 📦 Batches Page (/batches)
+### Batches Page (/batches)
 
 **Batch management and processing**
 
@@ -176,12 +176,12 @@ user001,purchase,2025-01-15T10:45:00Z,"{\"amount\":99.99}"
 
 **Batch Statuses:**
 
-- 🔵 `uploaded` - Ready for processing
-- 🟡 `processing` - Currently being processed
-- 🟢 `completed` - Successfully processed
-- 🔴 `failed` - Processing failed
+- `uploaded` - Ready for processing
+- `processing` - Currently being processed
+- `completed` - Successfully processed
+- `failed` - Processing failed
 
-### 📊 Metrics Page (/metrics)
+### Metrics Page (/metrics)
 
 **Data visualization and analysis**
 
@@ -198,7 +198,7 @@ user001,purchase,2025-01-15T10:45:00Z,"{\"amount\":99.99}"
 - Average events per user
 - Hourly event distribution
 
-### 🛡️ Admin Page (/admin)
+### Admin Page (/admin)
 
 **System administration and monitoring**
 
@@ -208,7 +208,7 @@ user001,purchase,2025-01-15T10:45:00Z,"{\"amount\":99.99}"
 - **Job Retry** - Manual job reprocessing
 - **API Key Protection** - Secure admin access
 
-## 🔌 API Integration
+## API Integration
 
 ### Backend Communication
 
@@ -262,7 +262,7 @@ GET /health
 - **Authentication** - Proper error handling for admin routes
 - **Correlation IDs** - Request tracking for debugging
 
-## 🧪 Testing Strategy
+## Testing Strategy
 
 ### Test Coverage
 
@@ -295,7 +295,7 @@ Tests:       67 passed, 67 total
 Coverage:    > 90% across all components
 ```
 
-## 🚀 Deployment Options
+## Deployment Options
 
 ### Vercel (Recommended)
 
@@ -348,8 +348,8 @@ pm2 start npm --name "event-metrics-ui" -- start
 
 | Variable                    | Description                | Required | Default                 |
 | --------------------------- | -------------------------- | -------- | ----------------------- |
-| `NEXT_PUBLIC_API_URL`       | Backend API endpoint       | ✅       | `http://localhost:3000` |
-| `NEXT_PUBLIC_ADMIN_API_KEY` | Admin dashboard access key | ✅       | -                       |
+| `NEXT_PUBLIC_API_URL`       | Backend API endpoint       | yes       | `http://localhost:3000` |
+| `NEXT_PUBLIC_ADMIN_API_KEY` | Admin dashboard access key | yes       | -                       |
 
 ### Performance Optimization
 
@@ -358,7 +358,7 @@ pm2 start npm --name "event-metrics-ui" -- start
 - **Bundle Analysis** - Webpack bundle analyzer
 - **Caching** - SWR for efficient data fetching
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -403,7 +403,7 @@ DEBUG=* npm run dev
 # Verify environment variables
 ```
 
-## 🤝 Contributing
+## Contributing
 
 ### Development Workflow
 
@@ -420,19 +420,3 @@ DEBUG=* npm run dev
 - **Prettier** - Code formatting
 - **Conventional Commits** - Commit message format
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
-For issues and questions:
-
-- Check the troubleshooting section
-- Review backend API documentation
-- Check browser console for errors
-- Verify environment configuration
-
----
-
-**Built with ❤️ using Next.js, TypeScript, and Tailwind CSS**
